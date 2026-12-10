@@ -1,0 +1,278 @@
+{
+ "scenario": {
+  "brand": {
+   "en": "Tannour Burger (fictional)",
+   "ar": "تنّور برجر (اسم افتراضي)"
+  },
+  "placements": "Restaurant and mall screens in 6 north Riyadh districts",
+  "treated": [
+   "Al Malqa",
+   "Al Yasmin",
+   "Hittin",
+   "Al Narjis",
+   "Al Sahafa",
+   "Al Aqiq"
+  ],
+  "start": "2026-03-29",
+  "days": 14,
+  "spend_sar": 60000,
+  "true_lift": 0.06,
+  "impressions": 1940000,
+  "screens": 46
+ },
+ "seed": 7,
+ "params": {
+  "base_median_orders": 420,
+  "base_log_sd": 0.45,
+  "trend_mean": 0.08,
+  "trend_sd": 0.1,
+  "weekly_res": [
+   0.0,
+   0.0,
+   0.0,
+   0.06,
+   0.2,
+   0.17,
+   0.02
+  ],
+  "weekly_off": [
+   0.08,
+   0.08,
+   0.06,
+   0.03,
+   -0.18,
+   -0.12,
+   0.08
+  ],
+  "ramadan_res": 0.12,
+  "ramadan_off": -0.22,
+  "eid": -0.25,
+  "payday_days": {
+   "27": 0.07,
+   "28": 0.06,
+   "29": 0.04,
+   "30": 0.03
+  },
+  "summer_res": -0.1,
+  "macro_phi": 0.97,
+  "macro_sd": 0.006,
+  "north_phi": 0.95,
+  "north_sd": 0.008,
+  "noise_phi": 0.5,
+  "noise_sd": 0.04
+ },
+ "districts": {
+  "Al Olaya": {
+   "base": 513.3,
+   "trend": 0.113,
+   "mix": 0.25,
+   "north": 0.45,
+   "aov": 57.35
+  },
+  "Al Malqa": {
+   "base": 553.3,
+   "trend": 0.1687,
+   "mix": 0.8,
+   "north": 0.95,
+   "aov": 63.6
+  },
+  "Al Yasmin": {
+   "base": 543.6,
+   "trend": 0.0257,
+   "mix": 0.9,
+   "north": 0.95,
+   "aov": 56.44
+  },
+  "Hittin": {
+   "base": 354.3,
+   "trend": -0.0279,
+   "mix": 0.85,
+   "north": 0.9,
+   "aov": 59.12
+  },
+  "Al Narjis": {
+   "base": 324.5,
+   "trend": 0.0994,
+   "mix": 0.92,
+   "north": 1.0,
+   "aov": 55.06
+  },
+  "Al Sahafa": {
+   "base": 476.7,
+   "trend": 0.0633,
+   "mix": 0.7,
+   "north": 0.9,
+   "aov": 68.08
+  },
+  "Al Aqiq": {
+   "base": 278.5,
+   "trend": 0.2422,
+   "mix": 0.55,
+   "north": 0.85,
+   "aov": 67.79
+  },
+  "King Fahd": {
+   "base": 245.7,
+   "trend": -0.052,
+   "mix": 0.35,
+   "north": 0.6,
+   "aov": 62.07
+  },
+  "Al Wurud": {
+   "base": 619.2,
+   "trend": 0.1233,
+   "mix": 0.5,
+   "north": 0.55,
+   "aov": 61.05
+  },
+  "Al Muruj": {
+   "base": 329.6,
+   "trend": 0.227,
+   "mix": 0.6,
+   "north": 0.7,
+   "aov": 73.28
+  },
+  "Al Sulimaniyah": {
+   "base": 414.8,
+   "trend": -0.0335,
+   "mix": 0.4,
+   "north": 0.45,
+   "aov": 66.7
+  },
+  "Al Rawdah": {
+   "base": 501.5,
+   "trend": 0.2139,
+   "mix": 0.85,
+   "north": 0.35,
+   "aov": 51.82
+  },
+  "Al Nakheel": {
+   "base": 378.7,
+   "trend": 0.1899,
+   "mix": 0.75,
+   "north": 0.65,
+   "aov": 71.2
+  },
+  "Al Rabwah": {
+   "base": 574.6,
+   "trend": 0.0075,
+   "mix": 0.8,
+   "north": 0.25,
+   "aov": 66.16
+  },
+  "Al Malaz": {
+   "base": 495.3,
+   "trend": -0.1049,
+   "mix": 0.6,
+   "north": 0.3,
+   "aov": 50.17
+  },
+  "Al Naseem": {
+   "base": 722.0,
+   "trend": 0.1151,
+   "mix": 0.9,
+   "north": 0.2,
+   "aov": 66.02
+  },
+  "Al Hamra": {
+   "base": 359.7,
+   "trend": -0.0324,
+   "mix": 0.8,
+   "north": 0.4,
+   "aov": 52.89
+  },
+  "Qurtubah": {
+   "base": 224.3,
+   "trend": 0.1397,
+   "mix": 0.88,
+   "north": 0.45,
+   "aov": 49.28
+  },
+  "Al Qirawan": {
+   "base": 383.2,
+   "trend": 0.1344,
+   "mix": 0.92,
+   "north": 1.0,
+   "aov": 72.61
+  },
+  "Al Arid": {
+   "base": 1064.0,
+   "trend": 0.112,
+   "mix": 0.95,
+   "north": 1.0,
+   "aov": 72.95
+  },
+  "Ishbiliyah": {
+   "base": 804.5,
+   "trend": 0.0257,
+   "mix": 0.9,
+   "north": 0.4,
+   "aov": 67.5
+  },
+  "Al Munsiyah": {
+   "base": 435.2,
+   "trend": 0.024,
+   "mix": 0.93,
+   "north": 0.5,
+   "aov": 48.01
+  },
+  "Al Shifa": {
+   "base": 619.8,
+   "trend": 0.0519,
+   "mix": 0.9,
+   "north": 0.05,
+   "aov": 48.01
+  },
+  "Al Aziziyah": {
+   "base": 527.7,
+   "trend": 0.0606,
+   "mix": 0.85,
+   "north": 0.0,
+   "aov": 66.99
+  },
+  "Al Suwaidi": {
+   "base": 851.0,
+   "trend": 0.2009,
+   "mix": 0.88,
+   "north": 0.1,
+   "aov": 57.56
+  },
+  "Dhahrat Laban": {
+   "base": 513.8,
+   "trend": -0.1205,
+   "mix": 0.9,
+   "north": 0.3,
+   "aov": 73.14
+  },
+  "Al Nada": {
+   "base": 234.6,
+   "trend": 0.0367,
+   "mix": 0.85,
+   "north": 0.85,
+   "aov": 50.87
+  },
+  "Al Falah": {
+   "base": 444.9,
+   "trend": 0.1647,
+   "mix": 0.75,
+   "north": 0.75,
+   "aov": 68.45
+  },
+  "Al Ghadir": {
+   "base": 395.3,
+   "trend": 0.2304,
+   "mix": 0.7,
+   "north": 0.8,
+   "aov": 61.7
+  },
+  "Al Izdihar": {
+   "base": 617.7,
+   "trend": 0.0599,
+   "mix": 0.72,
+   "north": 0.6,
+   "aov": 69.79
+  }
+ },
+ "true_incremental_orders": 2698.9200000000023,
+ "true_incremental_sales": 167306.09880000012
+}
